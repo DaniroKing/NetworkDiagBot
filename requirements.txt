@@ -1,0 +1,6 @@
+aiogram
+python-dotenv
+requests
+pythonping
+dnspython
+python-whois
